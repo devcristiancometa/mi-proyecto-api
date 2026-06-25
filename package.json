@@ -1,0 +1,14 @@
+{
+    "name": "api-juegos",
+    "version": "1.0.0",
+    "description": "Proyecto GameFinder usando la API de GameBrain",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "Cristian Cometa",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^5.2.1"
+    }
+}
