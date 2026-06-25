@@ -1,4 +1,4 @@
-HEAD
+
 # GameFinder - API de Videojuegos
 
 Aplicación web para consultar información de videojuegos mediante la API pública de GameBrain.
