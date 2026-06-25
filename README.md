@@ -1,3 +1,4 @@
+HEAD
 # GameFinder - API de Videojuegos
 
 Aplicación web para consultar información de videojuegos mediante la API pública de GameBrain.
@@ -76,3 +77,6 @@ GameFinder/
 ## Autor
 
 Cristian Cometa
+
+# mi-proyecto-api
+083914ab5041507df771ee475e13d677aa434bf4
